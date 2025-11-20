@@ -5,10 +5,10 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>fr.actuelburo</groupId>
-    <artifactId>cv-site</artifactId>
+    <artifactId>MyJava17Cv</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>cv-site</name>
-    <description>Site CV Spring Boot - Florent TREYVE</description>
+    <name>MyJava17Cv</name>
+    <description>Site CV Spring Boot Java 17 - Florent TREYVE</description>
     <packaging>jar</packaging>
 
     <parent>
