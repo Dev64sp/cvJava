@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8"/>
+    <title>CV - Florent TREYVE</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <style>
+        body {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            margin: 0;
+            padding: 2rem;
+            /*background: #0f172a; fond global sombre, très dev */
+            color: #e5e7eb;
+        }
+        .cv-container {
+            max-width: 960px;
+            margin: 0 auto;
+            background: #020617; /* très foncé */
+            padding: 2.5rem;
+            border-radius: 18px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.45);
+            border: 1px solid rgba(148,163,184,0.3);
+        }
+
+        /* Hero / entête modern IT */
+        .hero {
+            background: radial-gradient(circle at top left, rgba(56,189,248,0.18) 0, #020617 55%);
+            border-radius: 16px;
+            padding: 1.75rem 2rem;
+            display: flex;
+            align-items: center;
+            gap: 1.75rem;
+            margin-bottom: 2rem;
+			
+        }
+        .hero-left {
+            flex-shrink: 0;
+        }
+        .hero-right {
+            flex: 1;
+        }
+
+        .profile-photo {
+            width: 160px;
+            height: 160px;
+            border-radius: 18px;        /* plus rectangle arrondi, pas cercle */
+            object-fit: cover;
+            box-shadow: 0 10px 25px rgba(15,23,42,0.75);
+            border: 2px solid rgba(226,232,240,0.6);
+            background: #020617;
+        }
+
+        h1 {
+            margin: 0 0 .3rem 0;
+            font-size: 2.1rem;
+            letter-spacing: 0.03em;
+        }
+        .subtitle {
+            font-size: 1rem;
+            color: #e5e7eb;
+            opacity: 0.9;
+            margin-bottom: 0.75rem;
+        }
+        .contact {
+            font-size: 0.95rem;
+            color: #e5e7eb;
+        }
+        .contact a {
+            color: #b2beb5;
+            text-decoration: none;
+        }
+        .contact a:hover {
+            text-decoration: underline;
+        }
+
+        .top-links {
+            margin-top: 0.9rem;
+            font-size: 0.95rem;
+        }
+        .top-links a {
+            margin-right: 0.75rem;
+            color: #a5b4fc;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        .top-links a:hover {
+            text-decoration: underline;
+        }
+
+        h2 {
+            border-bottom: 1px solid rgba(148,163,184,0.4);
+            padding-bottom: 0.35rem;
+            margin-top: 2rem;
+            font-size: 1.25rem;
+            color: #e5e7eb;
+        }
+        .section {
+            margin-top: 1.5rem;
+        }
+        .section p, .section li {
+            color: #b2beb5;
+            font-size: 0.97rem;
+        }
+
+        .item-title {
+            font-weight: 600;
+            color: #e5e7eb;
+        }
+        .item-meta {
+            font-size: 0.85rem;
+            color: #94a3b8;
+            margin-bottom: 0.4rem;
+        }
+        ul {
+            padding-left: 1.1rem;
+        }
+
+        .chips {
+            display: flex;
+            flex-wrap: wrap;
+            gap: .4rem;
+            margin-top: 0.5rem;
+        }
+        .chip {
+            padding: .2rem .7rem;
+            border-radius: 999px;
+            background: rgba(15,23,42,0.9);
+            border: 1px solid rgba(148,163,184,0.6);
+            font-size: .8rem;
+            color: #e5e7eb;
+        }
+
+        a {
+            color: #b2beb5;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+
+        /* Responsive */
+        @media (max-width: 700px) {
+            .cv-container {
+                padding: 1.5rem;
+            }
+            .hero {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .profile-photo {
+                width: 150px;
+                height: 150px;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="cv-container">
+
+    <header class="hero">
+        <div class="hero-left">
+            <img src="/img/meKing.jpg" alt="Photo de Florent TREYVE" class="profile-photo"/>
+        </div>
+        <div class="hero-right">
+            <h1>Florent TREYVE</h1>
+            <div class="subtitle">Développeur back-end Java / PHP</div>
+            <div class="contact">
+                Sainte-Suzanne, Nouvelle-Aquitaine, France<br/>
+                📧 <a href="mailto:fl_o@hotmail.fr">fl_o@hotmail.fr</a><br/>
+                🔗 <a href="https://www.linkedin.com/in/florent-treyve-0a628276" target="_blank">LinkedIn</a><br/>
+                💻 <a href="https://github.com/Dev64sp" target="_blank">GitHub</a>
+            </div>
+            <div class="top-links">
+                🔍 <a href="/projects">Voir le détail des projets</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="section">
+        <h2>Profil</h2>
+        <p>
+            Développeur back-end multi-technos (PHP, Java, SQL, C#, Python…) avec une forte sensibilité
+            architecture (API, microservices, intégration), après une première carrière de plus de 10 ans
+            en direction technique / industrie. Habitué aux environnements complexes (ERP, CRM,
+            intégrations tierces, sécurité, Vault, SSO), j’aime concevoir des backends robustes,
+            documentés et testables.
+        </p>
+    </section>
+
+    <section class="section">
+        <h2>Compétences</h2>
+        <div class="chips">
+            <span class="chip">PHP (Symfony, CakePHP)</span>
+            <span class="chip">Java (Spring Boot)</span>
+            <span class="chip">C# / .NET</span>
+            <span class="chip">Python</span>
+            <span class="chip">SQL (MySQL, SQL Server)</span>
+            <span class="chip">API REST</span>
+            <span class="chip">Microservices</span>
+            <span class="chip">Vault / secrets</span>
+            <span class="chip">Sentry</span>
+            <span class="chip">Docker</span>
+            <span class="chip">Git / GitHub</span>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>Expériences</h2>
+
+        <div>
+            <div class="item-title">Développeur back-end – Actuelburo</div>
+            <div class="item-meta">Narrosse · Janvier 2023 – Aujourd’hui</div>
+            <ul>
+                <li>Développement d’API et microservices (Java, PHP) pour CRM, Bridge, Graph, Devices…</li>
+                <li>Intégration de systèmes externes (Sage, Vault, Microsoft Graph, Prestashop, Clearnox…).</li>
+                <li>Architecture de modules hexagonaux (Devices, VaultBundle, Bridge Java).</li>
+                <li>Contribution à la sécurité (Vault, 2FA TOTP, gestion des droits).</li>
+            </ul>
+        </div>
+
+        <div>
+            <div class="item-title">Développeur web – CEFii</div>
+            <div class="item-meta">Orthez · Juin 2021 – Janvier 2023</div>
+            <ul>
+                <li>Formation intensive en développement web (PHP, JS, Symfony, HTML/CSS).</li>
+                <li>Réalisation d’un site CV en Symfony 6.1 (<code>myCv</code>).</li>
+                <li>Participation au site <code>plantetflower.com</code> (Symfony 5.4).</li>
+            </ul>
+        </div>
+
+        <div>
+            <div class="item-title">Directeur technique / Responsable technique & achats – Agor Batiment / ROGA fr</div>
+            <div class="item-meta">Juin 2014 – Janvier 2021</div>
+            <ul>
+                <li>Pilotage R&amp;D produits, définition de gammes et cahiers des charges.</li>
+                <li>Coordination bureau d’études, méthodes, achats et approvisionnements.</li>
+                <li>Suivi qualité, coûts, délais et conformité aux normes.</li>
+            </ul>
+        </div>
+
+        <div>
+            <div class="item-title">TRIADIS Services – CSTJF Total Pau</div>
+            <div class="item-meta">2005 – 2014</div>
+            <ul>
+                <li>Gestionnaire délégué traitement déchets dangereux.</li>
+                <li>Chimiste-réceptionniste.</li>
+                <li>Chef de chantier dépollution chimique (ADEME).</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>Formation</h2>
+        <ul>
+            <li>TP Développeur Web (Niveau 5) – CEFii – 2021–2022</li>
+            <li>ETSL – Formation initiale scientifique / technique.</li>
+        </ul>
+    </section>
+
+    <section class="section">
+        <h2>Projets GitHub (aperçu)</h2>
+        <ul>
+            <li><strong>myCv</strong> (Symfony 6.1)&nbsp;: site CV personnel. <a href="/projects/mycv">Détail du projet</a></li>
+            <li><strong>plantetflower.com</strong> (Symfony 5.4)&nbsp;: site vitrine / e-commerce. <a href="/projects/plantetflower">Détail du projet</a></li>
+            <li><strong>apkStream</strong> (Kotlin / Android)&nbsp;: app de streaming vidéo. <a href="/projects/apkstream">Détail du projet</a></li>
+            <li><strong>javaBridge</strong> (Java)&nbsp;: POC de bridge asynchrone. <a href="/projects/javabridge">Détail du projet</a></li>
+            <li><strong>vaultBundle</strong> (PHP / Symfony)&nbsp;: intégration HashiCorp Vault. <a href="/projects/vaultbundle">Détail du projet</a></li>
+			<li><strong>hycrypt</strong> (C#)&nbsp;: Systeme de chiffrement/déchiffrement de données. <a href="/projects/hycrypt">Détail du projet</a></li>
+        </ul>
+    </section>
+</div>
+</body>
+</html>

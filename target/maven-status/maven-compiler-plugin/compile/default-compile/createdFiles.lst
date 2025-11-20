@@ -1,0 +1,5 @@
+fr\actuelburo\cv\service\ProjectService.class
+fr\actuelburo\cv\web\CvController.class
+fr\actuelburo\cv\web\ProjectController.class
+fr\actuelburo\cv\CvApplication.class
+fr\actuelburo\cv\model\Project.class
